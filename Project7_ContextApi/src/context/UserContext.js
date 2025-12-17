@@ -1,0 +1,10 @@
+//import React from 'react';
+
+
+//const UserContext = React.createContext()
+
+import {createContext} from 'react'
+
+const UserContext = createContext();
+
+export default UserContext;        // for every context we can make a provider and everything wrapped inside it got the access to this context 
