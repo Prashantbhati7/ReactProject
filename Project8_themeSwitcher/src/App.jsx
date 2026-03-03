@@ -1,8 +1,10 @@
 import { useState,useEffect } from 'react'
-import { ThemeProvider } from './context/Theme'
+import {ThemeProvider} from './context/ThemeProvider.jsx'
 import { Card,Themebtn } from './component';
+
 function App() {
-  
+  //const {themeMode} = useTheme();
+
   const [themeMode,setThemeMode] = useState("light");
   const lightTheme = ()=>{
     setThemeMode('light');
@@ -22,11 +24,11 @@ function App() {
     <>
     <ThemeProvider value={{themeMode,lightTheme,darkTheme}}>
     <div className='bg-zinc-700 text-3xl text-center'>BAsic Theme Switcher </div>
-    <div className='flex flex-wrap min-h-screen items-center '>
+    <div className='flex flex-wrap min-h-screen dark:bg-[#212121] items-center '>
       <div className="w-full">
       <div className="w-full max-w-smmx-auto
       flex justify-center mb-4">
-      <Themebtn/>
+      <Themebtn> </Themebtn>
       </div>
       
       <div className="w-full max-w-sm mx-auto">

@@ -7,7 +7,7 @@ const UserContextProvider = ({children})=>{
         const [user,setuser] = useState(null);
         return (
             <UserContext.Provider value={{user,setuser}}>             {/* wrapping childrens as it is inside usercontext provider  */}  
-            {children}
+                {children}
             </UserContext.Provider>
         )
 }

@@ -1,11 +1,12 @@
 import React,{useState,useContext} from 'react'
 import UserContext from '../context/userContext'
+import { Link } from 'react-router-dom';
 
 function Login() {
     const [username, setUsername] = useState("");
     const [pass, setPass] = useState("")
 
-    const  {setuser} = useContext(UserContext);
+    const  {setuser,user} = useContext(UserContext);
     const handlesubmit = (e)=>{
         e.preventDefault();
         setuser({username,pass});
@@ -24,6 +25,9 @@ function Login() {
             </div>
             <button className='border border-amber-300 bg-blue-500 transition delay-100 duration-300 ease-in-out active:scale-50' onClick={handlesubmit}>Login </button>
         </div>
+      <Link to="/profile">Profile</Link>
+      <br />
+      <Link to="/otherpage">OtherPage</Link>
     </div>
   )
 }
